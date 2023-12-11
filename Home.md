@@ -1,5 +1,9 @@
 # Welcome to the Ambient-Soundscape-Generator wiki!
 
+
+![Screenshot_playing](https://github.com/dmpavlou/Ambient-Soundscape-Generator/assets/144623356/721ea7b9-b337-48ae-ad1c-e431d4e03c5f)
+
+
 ## **WHAT IS IT?**
 Imagine an app that creates an entire soundscape around your favorite jingle, sound or piece of music. The Ambient Soundscape Generator quietly works behind the scenes to bring you real-time ambient soundscapes, based on the audio file you provide it with.
 
@@ -16,6 +20,3 @@ As your soundscapes evolve in real-time, you might stumble upon a creation worth
 To save the results: 
 * Choose the name and file location of your future soundscape. 
 * Capture the part you desire by clicking once to start and twice to finish.
-
-### UI of the app:
-![Screenshot_playing](https://github.com/dmpavlou/Ambient-Soundscape-Generator/assets/144623356/721ea7b9-b337-48ae-ad1c-e431d4e03c5f)
