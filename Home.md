@@ -19,6 +19,6 @@ To save the results:
 * Choose the name and file location of your future soundscape. 
 * Capture the part you desire by clicking once to start and twice to finish.
 
-### UI:
+## UI:
 ![Screenshot_playing](https://github.com/dmpavlou/Ambient-Soundscape-Generator/assets/144623356/721ea7b9-b337-48ae-ad1c-e431d4e03c5f)
 
