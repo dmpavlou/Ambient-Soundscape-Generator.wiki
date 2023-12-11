@@ -1,7 +1,7 @@
-Welcome to the Ambient-Soundscape-Generator wiki!
+# Welcome to the Ambient-Soundscape-Generator wiki!
 
-**WHAT IS IT? **
-Imagine an app that creates an entire soundscape around your favourite jingle, sound or piece of music. The Ambient Soundscape Generator quietly works behind the scenes to bring you real-time ambient soundscapes, based on the audio file you provide it with.
+**WHAT IS IT?**
+Imagine an app that creates an entire soundscape around your favorite jingle, sound or piece of music. The Ambient Soundscape Generator quietly works behind the scenes to bring you real-time ambient soundscapes, based on the audio file you provide it with.
 
 **HOW IT WORKS:**
 1. Turn the sound on by clicking the speaker button on the top-right corner of the app.
