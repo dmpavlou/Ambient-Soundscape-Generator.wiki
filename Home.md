@@ -9,7 +9,7 @@ Imagine an app that creates an entire soundscape around your favorite jingle, so
 ## **HOW IT WORKS**
 1. Turn the sound on by clicking the speaker button on the top-right corner of the app.
 2. Drag and drop your audio file. (.mp3, .wav, .aif, .aiff, .flac)
-3. Select and capture the essence of your soundscape by manually starting and stopping the record button. Be mindful to turn it off to avoid unnecessary silence!
+3. Select and capture the essence of your soundscape by manually starting and stopping the record button. Be mindful to turn it off to avoid unnecessary silence! _It is advised to capture around 3 seconds of sound as the essence of your soundscape, but feel free to experiment._
 4. Click START and enjoy.
 
 
